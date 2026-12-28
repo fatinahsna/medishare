@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="medishare" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/medishare" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="include" />
+					<Add directory="src" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/medishare" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="include/ClinicList.h" />
+		<Unit filename="include/DistributionManager.h" />
+		<Unit filename="include/ExpiryHeap.h" />
+		<Unit filename="include/FileManager.h" />
+		<Unit filename="include/MedicineHashTable.h" />
+		<Unit filename="include/MedicineList.h" />
+		<Unit filename="include/Menu.h" />
+		<Unit filename="include/Models.h" />
+		<Unit filename="include/RequestQueue.h" />
+		<Unit filename="include/UserAuth.h" />
+		<Unit filename="include/Utils.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="src/ClinicList.cpp" />
+		<Unit filename="src/DistributionManager.cpp" />
+		<Unit filename="src/ExpiryHeap.cpp" />
+		<Unit filename="src/FileManager.cpp" />
+		<Unit filename="src/MedicineHashTable.cpp" />
+		<Unit filename="src/MedicineList.cpp" />
+		<Unit filename="src/Menu.cpp" />
+		<Unit filename="src/RequestQueue.cpp" />
+		<Unit filename="src/UserAuth.cpp" />
+		<Unit filename="src/Utils.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
