@@ -1,0 +1,45 @@
+#ifndef MEDICINELIST_H
+#define MEDICINELIST_H
+#include "Models.h"
+
+class MedicineList
+{
+private:
+    struct Node
+    {
+        MedicineBatch item;
+        Node *next;
+    };
+
+    Node *headPtr;
+    int itemCount;
+
+    // Merge Sort
+    Node* mergeSort(Node *head);
+    Node* merge(Node *left, Node *right);
+    Node* split(Node *head);
+
+public:
+    MedicineList();
+    ~MedicineList();
+
+    MedicineList(const MedicineList&) = delete;
+    MedicineList& operator=(const MedicineList&) = delete;
+
+    bool addBatch(MedicineBatch batch);
+    bool editBatch(int batchID, MedicineBatch updated);
+    bool deleteBatch(int batchID);
+    bool verifyBatch(int batchID, bool approved, string remarks);
+    bool allocate(int batchID, int quantity);
+    int markExpired(string todayDate);
+    bool disposeBatch(int batchID, string method);
+
+    MedicineBatch* searchByName(string keyword);
+    void sortByExpiry();
+    void displayNearExpiry(int days, string todayDate);
+    void display();
+    int getSize();
+    bool isEmpty();
+};
+
+#endif
