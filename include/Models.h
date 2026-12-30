@@ -6,8 +6,7 @@ using namespace std;
 struct MedicineBatch
 {
     int batchID, quantity;
-    string batchNumber, name, category, expiryDate;
-    string donorName, condition, remarks, status;
+    string batchNumber, medicineName, medicineCategory, expiryDate;
+    string donorName, medicineCondition, medicineRemarks, medicineStatus;
 };
-
 #endif

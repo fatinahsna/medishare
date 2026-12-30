@@ -1,6 +1,8 @@
 #ifndef MEDICINELIST_H
 #define MEDICINELIST_H
+#include <string>
 #include "Models.h"
+using namespace std;
 
 class MedicineList
 {
@@ -15,9 +17,9 @@ private:
     int itemCount;
 
     // Merge Sort
-    Node* mergeSort(Node *head);
+    Node* mergeSort(Node *start);
     Node* merge(Node *left, Node *right);
-    Node* split(Node *head);
+    Node* split(Node *start);
 
 public:
     MedicineList();
@@ -29,13 +31,14 @@ public:
     bool addBatch(MedicineBatch batch);
     bool editBatch(int batchID, MedicineBatch updated);
     bool deleteBatch(int batchID);
-    bool verifyBatch(int batchID, bool approved, string remarks);
+    bool verifyBatch(int batchID, bool approved, string medicineRemarks);
     bool allocate(int batchID, int quantity);
     int markExpired(string todayDate);
     bool disposeBatch(int batchID, string method);
 
     MedicineBatch* searchByName(string keyword);
     void sortByExpiry();
+
     void displayNearExpiry(int days, string todayDate);
     void display();
     int getSize();

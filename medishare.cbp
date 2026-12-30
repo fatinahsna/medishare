@@ -32,6 +32,9 @@
 		</Build>
 		<Compiler>
 			<Add option="-Wall" />
+			<Add option="-std=c++11" />
+			<Add directory="include" />
+			<Add directory="src" />
 		</Compiler>
 		<Unit filename="include/ClinicList.h" />
 		<Unit filename="include/DistributionManager.h" />
