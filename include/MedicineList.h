@@ -21,6 +21,8 @@ private:
     Node* merge(Node *left, Node *right);
     Node* split(Node *start);
 
+    friend class FileManager;
+
 public:
     MedicineList();
     ~MedicineList();

@@ -22,6 +22,8 @@ private:
     int totalDisposed;
     int totalRemaining;
 
+    friend class FileManager;
+
 public:
     DistributionManager(MedicineList &meds,
                         ClinicList &clinics,

@@ -4,6 +4,20 @@
 #include "Models.h"
 
 class ClinicList {
+private:
+    struct Node {
+        Clinic data;
+        Node* next;
+    };
+    Node* head;
+    int size;
+
+    static bool isValid(const Clinic& c);
+    static Node* mergeSort(Node* first);
+    static Node* merge(Node* a, Node* b);
+
+    friend class FileManager;
+
 public:
     ClinicList();
     ~ClinicList();
@@ -20,18 +34,6 @@ public:
     void display();
     int getSize();
     bool isEmpty();
-
-private:
-    struct Node {
-        Clinic data;
-        Node* next;
-    };
-    Node* head;
-    int size;
-
-    static bool isValid(const Clinic& c);
-    static Node* mergeSort(Node* first);
-    static Node* merge(Node* a, Node* b);
 };
 
 #endif

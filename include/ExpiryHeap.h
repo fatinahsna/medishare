@@ -5,6 +5,15 @@
 
 // Min-heap of Available batches: the earliest expiry date is at the root
 class ExpiryHeap {
+private:
+    MedicineBatch* items;   // complete binary tree stored level by level
+    int capacity;
+    int size;
+
+    void heapifyUp(int index);
+    void heapifyDown(int index);
+    void swapItems(int a, int b);
+
 public:
     ExpiryHeap(int capacity);
     ~ExpiryHeap();
@@ -16,15 +25,6 @@ public:
     MedicineBatch peekMin();
     bool isEmpty();
     int getSize();
-
-private:
-    MedicineBatch* items;   // complete binary tree stored level by level
-    int capacity;
-    int size;
-
-    void heapifyUp(int index);
-    void heapifyDown(int index);
-    void swapItems(int a, int b);
 };
 
 #endif
