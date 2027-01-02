@@ -1,0 +1,10 @@
+1|Klinik Sihat Ayer Keroh|Clinic|Ayer Keroh, Melaka|06-2314567|1
+2|Klinik Harapan Bukit Beruang|Clinic|Bukit Beruang, Melaka|06-2318890|1
+3|Klinik Kasih Jasin|Clinic|Jasin, Melaka|06-5291122|1
+4|Pusat Kesihatan Alor Gajah|Clinic|Alor Gajah, Melaka|06-5567788|1
+5|Klinik Desa Merlimau|Clinic|Merlimau, Melaka|06-2634455|1
+6|Klinik Mesra Krubong|Clinic|Krubong, Melaka|06-3364455|0
+7|Klinik Warga Tanjung Kling|Clinic|Tanjung Kling, Melaka|06-3512233|0
+8|Aminah Yusof|Individual|Taman Melaka Raya, Melaka|012-3456789|1
+9|Rajan Krishnan|Individual|Batu Berendam, Melaka|017-8845521|0
+10|Klinik Pergigian Sentosa|Clinic|Bandar Hilir, Melaka|06-2829900|1

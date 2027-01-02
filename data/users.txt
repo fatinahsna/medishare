@@ -1,0 +1,10 @@
+clinic_kasih|B0D8DBECD8EEBCD5D0|Clinic
+clinic_harapan|B0D8DBECD8EEBCD5D0|Clinic
+clinic_sihat|B0D8DBECD8EEBCD5D0|Clinic
+donor_sarah|B1DBE0EDE1BCBDD6|Donor
+donor_ravi|B1DBE0EDE1BCBDD6|Donor
+donor_mei|B1DBE0EDE1BCBDD6|Donor
+donor_hafiz|B1DBE0EDE1BCBDD6|Donor
+donor_aisyah|B1DBE0EDE1BCBDD6|Donor
+pharmacist1|BDD4D3F0DCECBCD5D0|Admin
+admin|AED0DFE7DDBCBDD6|Admin

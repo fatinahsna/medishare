@@ -1,0 +1,10 @@
+1|1|Paracetamol 500mg|50|0|Pending
+2|2|Amoxicillin 500mg|30|0|Pending
+3|3|Vitamin C 1000mg|40|0|Pending
+4|4|Omeprazole 20mg|25|0|Pending
+5|5|Paracetamol 500mg|100|0|Pending
+6|8|Amoxicillin 500mg|20|0|Pending
+7|10|Vitamin C 1000mg|30|0|Pending
+8|1|Ibuprofen 400mg|15|0|Pending
+9|2|Oral Rehydration Salts|40|0|Pending
+10|3|Cetirizine 10mg|10|0|Pending
