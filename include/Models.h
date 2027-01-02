@@ -3,7 +3,6 @@
 #include <string>
 using namespace std;
 
-
 struct Clinic {
     int clinicID = 0;
     string name;
