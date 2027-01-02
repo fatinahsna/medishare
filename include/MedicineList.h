@@ -22,6 +22,7 @@ private:
     Node* split(Node *start);
 
     friend class FileManager;
+    friend class Menu;
 
 public:
     MedicineList();
