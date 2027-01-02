@@ -16,8 +16,9 @@ static string getTodayDate()
 // 1. Constructor
 DistributionManager::DistributionManager(MedicineList &meds,
                                          ClinicList &clinics,
-                                         ExpiryHeap &heap)
-    : meds(meds), clinics(clinics), heap(heap)
+                                         ExpiryHeap &heap,
+                                         MedicineHashTable &hashTable)
+    : meds(meds), clinics(clinics), heap(heap), hashTable(hashTable)
 {
     totalDonated = totalDistributed = totalExpired = 0;
     totalDisposed = totalRemaining = 0;
@@ -47,7 +48,7 @@ bool DistributionManager::matchRequest(Request &request)
     while (!heap.isEmpty() && remaining > 0)
     {
         int id = heap.extractMin().batchID;
-        MedicineBatch *current = meds.searchByID(id);
+        MedicineBatch *current = hashTable.search(id);
 
         if (current == NULL || current->medicineStatus != "Available" ||
             current->expiryDate < today)

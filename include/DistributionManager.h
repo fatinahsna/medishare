@@ -5,6 +5,8 @@
 #include "ClinicList.h"
 #include "ExpiryHeap.h"
 #include "RequestQueue.h"
+#include "MedicineHashTable.h"
+
 
 class DistributionManager
 {
@@ -12,6 +14,7 @@ private:
     MedicineList &meds;
     ClinicList &clinics;
     ExpiryHeap &heap;
+    MedicineHashTable &hashTable;
 
     int totalDonated;
     int totalDistributed;
@@ -22,7 +25,8 @@ private:
 public:
     DistributionManager(MedicineList &meds,
                         ClinicList &clinics,
-                        ExpiryHeap &heap);
+                        ExpiryHeap &heap,
+                        MedicineHashTable &hashTable);
 
     ~DistributionManager();
 
