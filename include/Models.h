@@ -13,4 +13,10 @@ struct Clinic {
     bool verified = false;
 };
 
+struct MedicineBatch
+{
+    int batchID, quantity;
+    string batchNumber, medicineName, medicineCategory, expiryDate;
+    string donorName, medicineCondition, medicineRemarks, medicineStatus;
+};
 #endif
